@@ -1,0 +1,726 @@
+
+<html>
+<head>
+    <title>WordPress CVE Dashboard</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid #ccc; padding: 8px; }
+        th { background: #333; color: white; }
+        tr:nth-child(even) { background: #f2f2f2; }
+    </style>
+</head>
+<body>
+    <h1>WordPress CVE Dashboard</h1>
+    <p>Showing 100 vulnerabilities from NVD API</p>
+    <table>
+        <tr>
+            <th>CVE ID</th>
+            <th>Description</th>
+            <th>CVSS Score</th>
+            <th>Published</th>
+        </tr>
+        
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2004-1559">CVE-2004-1559</a></td>
+            <td>Multiple cross-site scripting (XSS) vulnerabilities in Wordpress 1.2 allow remote attackers to inject arbitrary web script or HTML via the (1) redirect_to, text, popupurl, or popuptitle parameters to wp-login.php, (2) redirect_url parameter to admin-header.php, (3) popuptitle, popupurl, content, or post_title parameters to bookmarklet.php, (4) cat_ID parameter to categories.php, (5) s parameter to edit.php, or (6) s or mode parameter to edit-comments.php.</td>
+            <td>N/A</td>
+            <td>2004-12-31T05:00:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2004-1584">CVE-2004-1584</a></td>
+            <td>CRLF injection vulnerability in wp-login.php in WordPress 1.2 allows remote attackers to perform HTTP Response Splitting attacks to modify expected HTML content from the server via the text parameter.</td>
+            <td>N/A</td>
+            <td>2004-12-31T05:00:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2005-1102">CVE-2005-1102</a></td>
+            <td>Multiple cross-site scripting (XSS) vulnerabilities in template-functions-post.php in WordPress 1.5 and earlier allow remote attackers to execute arbitrary commands via the (1) content or (2) title of the post.</td>
+            <td>N/A</td>
+            <td>2005-05-02T04:00:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2005-1687">CVE-2005-1687</a></td>
+            <td>SQL injection vulnerability in wp-trackback.php in Wordpress 1.5 and earlier allows remote attackers to execute arbitrary SQL commands via the tb_id parameter.</td>
+            <td>N/A</td>
+            <td>2005-05-20T04:00:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2005-1688">CVE-2005-1688</a></td>
+            <td>Wordpress 1.5 and earlier allows remote attackers to obtain sensitive information via a direct request to files in (1) wp-content/themes/, (2) wp-includes/, or (3) wp-admin/, which reveal the path in an error message.</td>
+            <td>5.3</td>
+            <td>2005-05-20T04:00:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2005-1810">CVE-2005-1810</a></td>
+            <td>SQL injection vulnerability in template-functions-category.php in WordPress 1.5.1 allows remote attackers to execute arbitrary SQL commands via the $cat_ID variable, as demonstrated using the cat parameter to index.php.</td>
+            <td>N/A</td>
+            <td>2005-06-01T04:00:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2005-1921">CVE-2005-1921</a></td>
+            <td>Eval injection vulnerability in PEAR XML_RPC 1.3.0 and earlier (aka XML-RPC or xmlrpc) and PHPXMLRPC (aka XML-RPC For PHP or php-xmlrpc) 1.1 and earlier, as used in products such as (1) WordPress, (2) Serendipity, (3) Drupal, (4) egroupware, (5) MailWatch, (6) TikiWiki, (7) phpWebSite, (8) Ampache, and others, allows remote attackers to execute arbitrary PHP code via an XML file, which is not properly sanitized before being used in an eval statement.</td>
+            <td>N/A</td>
+            <td>2005-07-05T04:00:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2005-2107">CVE-2005-2107</a></td>
+            <td>Multiple cross-site scripting (XSS) vulnerabilities in post.php in WordPress 1.5.1.2 and earlier allow remote attackers to inject arbitrary web script or HTML via the (1) p or (2) comment parameter.</td>
+            <td>N/A</td>
+            <td>2005-07-05T04:00:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2005-2108">CVE-2005-2108</a></td>
+            <td>SQL injection vulnerability in XMLRPC server in WordPress 1.5.1.2 and earlier allows remote attackers to execute arbitrary SQL commands via input that is not filtered in the HTTP_RAW_POST_DATA variable, which stores the data in an XML file.</td>
+            <td>N/A</td>
+            <td>2005-07-05T04:00:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2005-2109">CVE-2005-2109</a></td>
+            <td>wp-login.php in WordPress 1.5.1.2 and earlier allows remote attackers to change the content of the forgotten password e-mail message via the message variable, which is not initialized before use.</td>
+            <td>N/A</td>
+            <td>2005-07-05T04:00:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2005-2110">CVE-2005-2110</a></td>
+            <td>WordPress 1.5.1.2 and earlier allows remote attackers to obtain sensitive information via (1) a direct request to menu-header.php or a "1" value in the feed parameter to (2) wp-atom.php, (3) wp-rss.php, or (4) wp-rss2.php, which reveal the path in an error message.  NOTE: vector [1] was later reported to also affect WordPress 2.0.1.</td>
+            <td>N/A</td>
+            <td>2005-07-05T04:00:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2005-2612">CVE-2005-2612</a></td>
+            <td>Direct code injection vulnerability in WordPress 1.5.1.3 and earlier allows remote attackers to execute arbitrary PHP code via the cache_lastpostdate[server] cookie.</td>
+            <td>N/A</td>
+            <td>2005-08-17T04:00:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2005-3330">CVE-2005-3330</a></td>
+            <td>The _httpsrequest function in Snoopy 1.2, as used in products such as (1) MagpieRSS, (2) WordPress, (3) Ampache, and (4) Jinzora, allows remote attackers to execute arbitrary commands via shell metacharacters in an HTTPS URL to an SSL protected web page, which is not properly handled by the fetch function.</td>
+            <td>N/A</td>
+            <td>2005-10-27T10:02:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2005-4463">CVE-2005-4463</a></td>
+            <td>WordPress before 1.5.2 allows remote attackers to obtain sensitive information via a direct request to (1) wp-includes/vars.php, (2) wp-content/plugins/hello.php, (3) wp-admin/upgrade-functions.php, (4) wp-admin/edit-form.php, (5) wp-settings.php, and (6) wp-admin/edit-form-comment.php, which leaks the path in an error message related to undefined functions or failed includes.  NOTE: the wp-admin/menu-header.php vector is already covered by CVE-2005-2110. NOTE: the vars.php, edit-form.php, wp-settings.php, and edit-form-comment.php vectors were also reported to affect WordPress 2.0.1.</td>
+            <td>N/A</td>
+            <td>2005-12-21T22:03:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-0733">CVE-2006-0733</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in WordPress 2.0.0 allows remote attackers to inject arbitrary web script or HTML via scriptable attributes such as (1) onfocus and (2) onblur in the "author's website" field.  NOTE: followup comments to the researcher's web log suggest that this issue is only exploitable by the same user who injects the XSS, so this might not be a vulnerability</td>
+            <td>N/A</td>
+            <td>2006-02-16T11:02:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-0985">CVE-2006-0985</a></td>
+            <td>Multiple cross-site scripting (XSS) vulnerabilities in the "post comment" functionality of WordPress 2.0.1 and earlier allow remote attackers to inject arbitrary web script or HTML via the (1) name, (2) website, and (3) comment parameters.</td>
+            <td>N/A</td>
+            <td>2006-03-03T11:02:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-0986">CVE-2006-0986</a></td>
+            <td>WordPress 2.0.1 and earlier allows remote attackers to obtain sensitive information via a direct request to (1) default-filters.php, (2) template-loader.php, (3) rss-functions.php, (4) locale.php, (5) wp-db.php, and (6) kses.php in the wp-includes/ directory; and (7) edit-form-advanced.php, (8) admin-functions.php, (9) edit-link-form.php, (10) edit-page-form.php, (11) admin-footer.php, and (12) menu.php in the wp-admin directory; and possibly (13) list directory contents of the wp-includes directory.  NOTE: the vars.php, edit-form.php, wp-settings.php, and edit-form-comment.php vectors are already covered by CVE-2005-4463.  The menu-header.php vector is already covered by CVE-2005-2110.  Other vectors might be covered by CVE-2005-1688.  NOTE: if the typical installation of WordPress does not list any site-specific files to wp-includes, then vector [13] is not an exposure.</td>
+            <td>N/A</td>
+            <td>2006-03-03T11:02:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-1012">CVE-2006-1012</a></td>
+            <td>SQL injection vulnerability in WordPress 1.5.2, and possibly other versions before 2.0, allows remote attackers to execute arbitrary SQL commands via the User-Agent field in an HTTP header for a comment.</td>
+            <td>N/A</td>
+            <td>2006-03-06T21:02:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-1263">CVE-2006-1263</a></td>
+            <td>Multiple "unannounced" cross-site scripting (XSS) vulnerabilities in WordPress before 2.0.2 allow remote attackers to inject arbitrary web script or HTML via unknown attack vectors.</td>
+            <td>N/A</td>
+            <td>2006-03-19T02:02:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-1796">CVE-2006-1796</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in the paging links functionality in template-functions-links.php in Wordpress 1.5.2, and possibly other versions before 2.0.1, allows remote attackers to inject arbitrary web script or HTML to Internet Explorer users via the request URI ($_SERVER['REQUEST_URI']).</td>
+            <td>N/A</td>
+            <td>2006-04-17T20:06:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-2667">CVE-2006-2667</a></td>
+            <td>Direct static code injection vulnerability in WordPress 2.0.2 and earlier allows remote attackers to execute arbitrary commands by inserting a carriage return and PHP code when updating a profile, which is appended after a special comment sequence into files in (1) wp-content/cache/userlogins/ (2) wp-content/cache/users/ which are later included by cache.php, as demonstrated using the displayname argument.</td>
+            <td>N/A</td>
+            <td>2006-05-30T21:02:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-2702">CVE-2006-2702</a></td>
+            <td>vars.php in WordPress 2.0.2, possibly when running on Mac OS X, allows remote attackers to spoof their IP address via a PC_REMOTE_ADDR HTTP header, which vars.php uses to redefine $_SERVER['REMOTE_ADDR'].</td>
+            <td>N/A</td>
+            <td>2006-05-31T10:06:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-3389">CVE-2006-3389</a></td>
+            <td>index.php in WordPress 2.0.3 allows remote attackers to obtain sensitive information, such as SQL table prefixes, via an invalid paged parameter, which displays the information in an SQL error message.  NOTE: this issue has been disputed by a third party who states that the issue does not leak any target-specific information.</td>
+            <td>N/A</td>
+            <td>2006-07-06T20:05:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-3390">CVE-2006-3390</a></td>
+            <td>WordPress 2.0.3 allows remote attackers to obtain the installation path via a direct request to various files, such as those in the (1) wp-admin, (2) wp-content, and (3) wp-includes directories, possibly due to uninitialized variables.</td>
+            <td>N/A</td>
+            <td>2006-07-06T20:05:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-4028">CVE-2006-4028</a></td>
+            <td>Multiple unspecified vulnerabilities in WordPress before 2.0.4 have unknown impact and remote attack vectors.  NOTE: due to lack of details, it is not clear how these issues are different from CVE-2006-3389 and CVE-2006-3390, although it is likely that 2.0.4 addresses an unspecified issue related to "Anyone can register" functionality (user registration for guests).</td>
+            <td>N/A</td>
+            <td>2006-08-09T20:04:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-4208">CVE-2006-4208</a></td>
+            <td>Directory traversal vulnerability in wp-db-backup.php in Skippy WP-DB-Backup plugin for WordPress 1.7 and earlier allows remote authenticated users with administrative privileges to read arbitrary files via a .. (dot dot) in the backup parameter to edit.php.</td>
+            <td>N/A</td>
+            <td>2006-08-17T21:04:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-4743">CVE-2006-4743</a></td>
+            <td>WordPress 2.0.2 through 2.0.5 allows remote attackers to obtain sensitive information via a direct request for (1) 404.php, (2) akismet.php, (3) archive.php, (4) archives.php, (5) attachment.php, (6) blogger.php, (7) comments.php, (8) comments-popup.php, (9) dotclear.php, (10) footer.php, (11) functions.php, (12) header.php, (13) hello.php, (14) wp-content/themes/default/index.php, (15) links.php, (16) livejournal.php, (17) mt.php, (18) page.php, (19) rss.php, (20) searchform.php, (21) search.php, (22) sidebar.php, (23) single.php, (24) textpattern.php, (25) upgrade-functions.php, (26) upgrade-schema.php, or (27) wp-db-backup.php, which reveal the path in various error messages.  NOTE: another researcher has disputed the details of this report, stating that version 2.0.5 does not exist. NOTE: the admin-footer.php, admin-functions.php, default-filters.php, edit-form-advanced.php, edit-link-form.php, edit-page-form.php, kses.php, locale.php, rss-functions.php, template-loader.php, and wp-db.php vectors are already covered by CVE-2006-0986. The edit-form-comment.php, vars.php, and wp-settings.php vectors are already covered by CVE-2005-4463. The menu-header.php vector is already covered by CVE-2005-2110.</td>
+            <td>N/A</td>
+            <td>2006-09-13T22:07:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-5705">CVE-2006-5705</a></td>
+            <td>Multiple directory traversal vulnerabilities in plugins/wp-db-backup.php in WordPress before 2.0.5 allow remote authenticated users to read or overwrite arbitrary files via directory traversal sequences in the (1) backup and (2) fragment parameters in a GET request.</td>
+            <td>N/A</td>
+            <td>2006-11-04T01:07:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-6016">CVE-2006-6016</a></td>
+            <td>wp-admin/user-edit.php in WordPress before 2.0.5 allows remote authenticated users to read the metadata of an arbitrary user via a modified user_id parameter.</td>
+            <td>6.5</td>
+            <td>2006-11-21T23:07:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-6017">CVE-2006-6017</a></td>
+            <td>WordPress before 2.0.5 does not properly store a profile containing a string representation of a serialized object, which allows remote authenticated users to cause a denial of service (application crash) via a string that represents a (1) malformed or (2) large serialized object, because the object triggers automatic unserialization for display.</td>
+            <td>6.5</td>
+            <td>2006-11-21T23:07:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-6808">CVE-2006-6808</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in wp-admin/templates.php in WordPress 2.0.5 allows remote attackers to inject arbitrary web script or HTML via the file parameter.  NOTE: some sources have reported this as a vulnerability in the get_file_description function in wp-admin/admin-functions.php.</td>
+            <td>N/A</td>
+            <td>2006-12-28T21:28:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2006-6863">CVE-2006-6863</a></td>
+            <td>PHP remote file inclusion vulnerability in the Enigma2 plugin (Enigma2.php) in Enigma WordPress Bridge allows remote attackers to execute arbitrary PHP code via a URL in the boarddir parameter.  NOTE: CVE disputes this issue, since $boarddir is set to a fixed value</td>
+            <td>9.8</td>
+            <td>2006-12-31T05:00:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-0106">CVE-2007-0106</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in the CSRF protection scheme in WordPress before 2.0.6 allows remote attackers to inject arbitrary web script or HTML via a CSRF attack with an invalid token and quote characters or HTML tags in URL variable names, which are not properly handled when WordPress generates a new link to verify the request.</td>
+            <td>N/A</td>
+            <td>2007-01-09T00:28:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-0107">CVE-2007-0107</a></td>
+            <td>WordPress before 2.0.6, when mbstring is enabled for PHP, decodes alternate character sets after escaping the SQL query, which allows remote attackers to bypass SQL injection protection schemes and execute arbitrary SQL commands via multibyte charsets, as demonstrated using UTF-7.</td>
+            <td>N/A</td>
+            <td>2007-01-09T00:28:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-0109">CVE-2007-0109</a></td>
+            <td>wp-login.php in WordPress 2.0.5 and earlier displays different error messages if a user exists or not, which allows remote attackers to obtain sensitive information and facilitates brute force attacks.</td>
+            <td>N/A</td>
+            <td>2007-01-09T00:28:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-0233">CVE-2007-0233</a></td>
+            <td>wp-trackback.php in WordPress 2.0.6 and earlier does not properly unset variables when the input data includes a numeric parameter with a value matching an alphanumeric parameter's hash value, which allows remote attackers to execute arbitrary SQL commands via the tb_id parameter.  NOTE: it could be argued that this vulnerability is due to a bug in the unset PHP command (CVE-2006-3017) and the proper fix should be in PHP; if so, then this should not be treated as a vulnerability in WordPress.</td>
+            <td>N/A</td>
+            <td>2007-01-13T02:28:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-0262">CVE-2007-0262</a></td>
+            <td>WordPress 2.0.6, and 2.1Alpha 3 (SVN:4662), does not properly verify that the m parameter value has the string data type, which allows remote attackers to obtain sensitive information via an invalid m[] parameter, as demonstrated by obtaining the path, and obtaining certain SQL information such as the table prefix.</td>
+            <td>N/A</td>
+            <td>2007-01-16T23:28:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-0539">CVE-2007-0539</a></td>
+            <td>The wp_remote_fopen function in WordPress before 2.1 allows remote attackers to cause a denial of service (bandwidth or thread consumption) via pingback service calls with a source URI that corresponds to a large file, which triggers a long download session without a timeout constraint.</td>
+            <td>N/A</td>
+            <td>2007-01-29T17:28:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-0540">CVE-2007-0540</a></td>
+            <td>WordPress allows remote attackers to cause a denial of service (bandwidth or thread consumption) via pingback service calls with a source URI that corresponds to a file with a binary content type, which is downloaded even though it cannot contain usable pingback data.</td>
+            <td>N/A</td>
+            <td>2007-01-29T17:28:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-0541">CVE-2007-0541</a></td>
+            <td>WordPress allows remote attackers to determine the existence of arbitrary files, and possibly read portions of certain files, via pingback service calls with a source URI that corresponds to a local pathname, which triggers different fault codes for existing and non-existing files, and in certain configurations causes a brief file excerpt to be published as a blog comment.</td>
+            <td>N/A</td>
+            <td>2007-01-29T17:28:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-1049">CVE-2007-1049</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in the wp_explain_nonce function in the nonce AYS functionality (wp-includes/functions.php) for WordPress 2.0 before 2.0.9 and 2.1 before 2.1.1 allows remote attackers to inject arbitrary web script or HTML via the file parameter to wp-admin/templates.php, and possibly other vectors involving the action variable.</td>
+            <td>N/A</td>
+            <td>2007-02-21T17:28:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-1230">CVE-2007-1230</a></td>
+            <td>Multiple cross-site scripting (XSS) vulnerabilities in wp-includes/functions.php in WordPress before 2.1.2-alpha allow remote attackers to inject arbitrary web script or HTML via (1) the Referer HTTP header or (2) the URI, a different vulnerability than CVE-2007-1049.</td>
+            <td>N/A</td>
+            <td>2007-03-02T22:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-1244">CVE-2007-1244</a></td>
+            <td>Cross-site request forgery (CSRF) vulnerability in the AdminPanel in WordPress 2.1.1 and earlier allows remote attackers to perform privileged actions as administrators, as demonstrated using the delete action in wp-admin/post.php.  NOTE: this issue can be leveraged to perform cross-site scripting (XSS) attacks and steal cookies via the post parameter.</td>
+            <td>N/A</td>
+            <td>2007-03-03T19:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-1277">CVE-2007-1277</a></td>
+            <td>WordPress 2.1.1, as downloaded from some official distribution sites during February and March 2007, contains an externally introduced backdoor that allows remote attackers to execute arbitrary commands via (1) an eval injection vulnerability in the ix parameter to wp-includes/feed.php, and (2) an untrusted passthru call in the iz parameter to wp-includes/theme.php.</td>
+            <td>N/A</td>
+            <td>2007-03-05T20:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-1409">CVE-2007-1409</a></td>
+            <td>WordPress allows remote attackers to obtain sensitive information via a direct request for wp-admin/admin-functions.php, which reveals the path in an error message.</td>
+            <td>N/A</td>
+            <td>2007-03-10T22:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-1599">CVE-2007-1599</a></td>
+            <td>wp-login.php in WordPress allows remote attackers to redirect authenticated users to other websites and potentially obtain sensitive information via the redirect_to parameter.</td>
+            <td>N/A</td>
+            <td>2007-03-22T23:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-1622">CVE-2007-1622</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in wp-admin/vars.php in WordPress before 2.0.10 RC2, and before 2.1.3 RC2 in the 2.1 series, allows remote authenticated users with theme privileges to inject arbitrary web script or HTML via the PATH_INFO in the administration interface, related to loose regular expression processing of PHP_SELF.</td>
+            <td>N/A</td>
+            <td>2007-03-23T00:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-1732">CVE-2007-1732</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in an mt import in wp-admin/admin.php in WordPress 2.1.2 allows remote authenticated administrators to inject arbitrary web script or HTML via the demo parameter.  NOTE: the provenance of this information is unknown; the details are obtained solely from third party information. NOTE: another researcher disputes this issue, stating that this is legitimate functionality for administrators.  However, it has been patched by at least one vendor</td>
+            <td>N/A</td>
+            <td>2007-03-28T20:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-1893">CVE-2007-1893</a></td>
+            <td>xmlrpc (xmlrpc.php) in WordPress 2.1.2, and probably earlier, allows remote authenticated users with the contributor role to bypass intended access restrictions and invoke the publish_posts functionality, which can be used to "publish a previously saved post."</td>
+            <td>N/A</td>
+            <td>2007-04-09T20:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-1894">CVE-2007-1894</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in wp-includes/general-template.php in WordPress before 20070309 allows remote attackers to inject arbitrary web script or HTML via the year parameter in the wp_title function.</td>
+            <td>N/A</td>
+            <td>2007-04-09T20:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-1897">CVE-2007-1897</a></td>
+            <td>SQL injection vulnerability in xmlrpc (xmlrpc.php) in WordPress 2.1.2, and probably earlier, allows remote authenticated users to execute arbitrary SQL commands via a string parameter value in an XML RPC mt.setPostCategories method call, related to the post_id variable.</td>
+            <td>N/A</td>
+            <td>2007-04-09T20:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-2426">CVE-2007-2426</a></td>
+            <td>PHP remote file inclusion vulnerability in myfunctions/mygallerybrowser.php in the myGallery 1.4b4 and earlier plugin for WordPress allows remote attackers to execute arbitrary PHP code via a URL in the myPath parameter.</td>
+            <td>N/A</td>
+            <td>2007-05-02T00:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-2481">CVE-2007-2481</a></td>
+            <td>PHP remote file inclusion vulnerability in wordtube-button.php in the wordTube 1.43 and earlier plugin for WordPress, when register_globals is enabled, allows remote attackers to execute arbitrary PHP code via a URL in the wpPATH parameter.</td>
+            <td>N/A</td>
+            <td>2007-05-03T17:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-2482">CVE-2007-2482</a></td>
+            <td>Directory traversal vulnerability in wordtube-button.php in the wordTube 1.43 and earlier plugin for WordPress, when register_globals is enabled, allows remote attackers to include and execute arbitrary local files via a .. (dot dot) in the wpPATH parameter.</td>
+            <td>N/A</td>
+            <td>2007-05-03T17:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-2483">CVE-2007-2483</a></td>
+            <td>Directory traversal vulnerability in js/wptable-button.php in the wp-Table 1.43 and earlier plugin for WordPress, when register_globals is enabled, allows remote attackers to include and execute arbitrary local files via the wpPATH parameter.</td>
+            <td>N/A</td>
+            <td>2007-05-03T17:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-2484">CVE-2007-2484</a></td>
+            <td>PHP remote file inclusion vulnerability in js/wptable-button.php in the wp-Table 1.43 and earlier plugin for WordPress, when register_globals is enabled, allows remote attackers to execute arbitrary PHP code via a URL in the wpPATH parameter.</td>
+            <td>N/A</td>
+            <td>2007-05-03T17:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-2485">CVE-2007-2485</a></td>
+            <td>PHP remote file inclusion vulnerability in myflash-button.php in the myflash 1.00 and earlier plugin for WordPress allows remote attackers to execute arbitrary PHP code via a URL in the wpPATH parameter.</td>
+            <td>N/A</td>
+            <td>2007-05-03T17:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-2627">CVE-2007-2627</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in sidebar.php in WordPress, when custom 404 pages that call get_sidebar are used, allows remote attackers to inject arbitrary web script or HTML via the query string (PHP_SELF), a different vulnerability than CVE-2007-1622.</td>
+            <td>N/A</td>
+            <td>2007-05-11T17:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-2714">CVE-2007-2714</a></td>
+            <td>Unspecified vulnerability in akismet.php in Matt Mullenweg Akismet before 2.0.2, a WordPress plugin, has unknown impact and attack vectors.</td>
+            <td>N/A</td>
+            <td>2007-05-16T10:19:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-2821">CVE-2007-2821</a></td>
+            <td>SQL injection vulnerability in wp-admin/admin-ajax.php in WordPress before 2.2 allows remote attackers to execute arbitrary SQL commands via the cookie parameter.</td>
+            <td>N/A</td>
+            <td>2007-05-22T21:30:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-2828">CVE-2007-2828</a></td>
+            <td>Cross-site request forgery (CSRF) vulnerability in adsense-deluxe.php in the AdSense-Deluxe 0.x plugin for WordPress allows remote attackers to perform unspecified actions as arbitrary users via unspecified vectors.</td>
+            <td>N/A</td>
+            <td>2007-05-22T21:30:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-3140">CVE-2007-3140</a></td>
+            <td>SQL injection vulnerability in xmlrpc.php in WordPress 2.2 allows remote authenticated users to execute arbitrary SQL commands via a parameter value in an XML RPC wp.suggestCategories methodCall, a different vector than CVE-2007-1897.</td>
+            <td>N/A</td>
+            <td>2007-06-08T16:30:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-3238">CVE-2007-3238</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in functions.php in the default theme in WordPress 2.2 allows remote authenticated administrators to inject arbitrary web script or HTML via the PATH_INFO (REQUEST_URI) to wp-admin/themes.php, a different vulnerability than CVE-2007-1622.  NOTE: this might not cross privilege boundaries in some configurations, since the Administrator role has the unfiltered_html capability.</td>
+            <td>N/A</td>
+            <td>2007-06-15T01:30:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-3239">CVE-2007-3239</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in searchform.php in the AndyBlue theme before 20070607 for WordPress allows remote attackers to inject arbitrary web script or HTML via the PHP_SELF portion of a URI to index.php.  NOTE: this can be leveraged for PHP code execution in an administrative session.</td>
+            <td>N/A</td>
+            <td>2007-06-15T01:30:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-3240">CVE-2007-3240</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in 404.php in the Vistered-Little theme for WordPress allows remote attackers to inject arbitrary web script or HTML via the URI (REQUEST_URI) that accesses index.php.  NOTE: this can be leveraged for PHP code execution in an administrative session.</td>
+            <td>N/A</td>
+            <td>2007-06-15T01:30:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-3241">CVE-2007-3241</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in blogroll.php in the cordobo-green-park theme for WordPress allows remote attackers to inject arbitrary web script or HTML via the PHP_SELF portion of a URI.</td>
+            <td>N/A</td>
+            <td>2007-06-15T01:30:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-3288">CVE-2007-3288</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in the skeltoac stats (Automattic Stats) 1.0 plugin for WordPress allows remote attackers to inject arbitrary web script or HTML via the HTTP Referer field.</td>
+            <td>N/A</td>
+            <td>2007-06-20T21:30:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-3543">CVE-2007-3543</a></td>
+            <td>Unrestricted file upload vulnerability in WordPress before 2.2.1 and WordPress MU before 1.2.3 allows remote authenticated users to upload and execute arbitrary PHP code by making a post that specifies a .php filename in the _wp_attached_file metadata field; and then sending this file's content, along with its post_ID value, to (1) wp-app.php or (2) app.php.</td>
+            <td>N/A</td>
+            <td>2007-07-03T20:30:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-3544">CVE-2007-3544</a></td>
+            <td>Unrestricted file upload vulnerability in (1) wp-app.php and (2) app.php in WordPress 2.2.1 and WordPress MU 1.2.3 allows remote authenticated users to upload and execute arbitrary PHP code via unspecified vectors, possibly related to the wp_postmeta table and the use of custom fields in normal (non-attachment) posts.  NOTE: this issue reportedly exists because of an incomplete fix for CVE-2007-3543.</td>
+            <td>N/A</td>
+            <td>2007-07-03T20:30:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-3639">CVE-2007-3639</a></td>
+            <td>WordPress before 2.2.2 allows remote attackers to redirect visitors to other websites and potentially obtain sensitive information via (1) the _wp_http_referer parameter to wp-pass.php, related to the wp_get_referer function in wp-includes/functions.php; and possibly other vectors related to (2) wp-includes/pluggable.php and (3) the wp_nonce_ays function in wp-includes/functions.php.</td>
+            <td>N/A</td>
+            <td>2007-07-10T00:30:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-4014">CVE-2007-4014</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in a certain index.php installation script related to the (1) Blix 0.9.1, (2) Blixed 1.0, and (3) BlixKrieg (Blix Krieg) 2.2 themes for WordPress allows remote attackers to inject arbitrary web script or HTML via the s parameter, possibly a related issue to CVE-2007-2757.  NOTE: the provenance of this information is unknown; the details are obtained solely from third party information.</td>
+            <td>N/A</td>
+            <td>2007-07-26T01:30:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-4104">CVE-2007-4104</a></td>
+            <td>Multiple cross-site scripting (XSS) vulnerabilities in the WP-FeedStats before 2.4 plugin for WordPress allow remote attackers to inject arbitrary web script or HTML via unspecified vectors, one of which involves an rss2 feed with an invalid or missing blog with an XSS sequence in the query string.</td>
+            <td>N/A</td>
+            <td>2007-07-31T10:17:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-4139">CVE-2007-4139</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in the Temporary Uploads editing functionality (wp-admin/includes/upload.php) in WordPress 2.2.1, allows remote attackers to inject arbitrary web script or HTML via the style parameter to wp-admin/upload.php.</td>
+            <td>N/A</td>
+            <td>2007-08-03T10:17:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-4153">CVE-2007-4153</a></td>
+            <td>Multiple cross-site scripting (XSS) vulnerabilities in WordPress 2.2.1 allow remote authenticated administrators to inject arbitrary web script or HTML via (1) the Options Database Table in the Admin Panel, accessed through options.php; or (2) the opml_url parameter to link-import.php.  NOTE: this might not cross privilege boundaries in some configurations, since the Administrator role has the unfiltered_html capability.</td>
+            <td>N/A</td>
+            <td>2007-08-03T20:17:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-4154">CVE-2007-4154</a></td>
+            <td>SQL injection vulnerability in options.php in WordPress 2.2.1 allows remote authenticated administrators to execute arbitrary SQL commands via the page_options parameter to (1) options-general.php, (2) options-writing.php, (3) options-reading.php, (4) options-discussion.php, (5) options-privacy.php, (6) options-permalink.php, (7) options-misc.php, and possibly other unspecified components.</td>
+            <td>N/A</td>
+            <td>2007-08-03T20:17:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-4165">CVE-2007-4165</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in index.php in the Blue Memories theme 1.5 for WordPress allows remote attackers to inject arbitrary web script or HTML via the s parameter, possibly a related issue to CVE-2007-2757 and CVE-2007-4014.  NOTE: the provenance of this information is unknown; the details are obtained solely from third party information.</td>
+            <td>N/A</td>
+            <td>2007-08-07T10:17:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-4166">CVE-2007-4166</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in index.php in the Unnamed theme 1.217, and Special Edition (SE) 1.02, before 20070804 for WordPress allows remote attackers to inject arbitrary web script or HTML via the s parameter, possibly a related issue to CVE-2007-2757, CVE-2007-4014, and CVE-2007-4165.  NOTE: some of these details are obtained from third party information.</td>
+            <td>N/A</td>
+            <td>2007-08-07T10:17:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-4480">CVE-2007-4480</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in index.php in the Sirius 1.0 theme for WordPress allows remote attackers to inject arbitrary web script or HTML via the PATH_INFO (PHP_SELF).</td>
+            <td>N/A</td>
+            <td>2007-08-22T23:17:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-4481">CVE-2007-4481</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in index.php in the (1) Blix 0.9.1 and (2) Blix 0.9.1 Rus themes for WordPress allows remote attackers to inject arbitrary web script or HTML via the PATH_INFO (PHP_SELF).</td>
+            <td>N/A</td>
+            <td>2007-08-22T23:17:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-4482">CVE-2007-4482</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in index.php in the Pool 1.0.7 theme for WordPress allows remote attackers to inject arbitrary web script or HTML via the PATH_INFO (PHP_SELF).</td>
+            <td>N/A</td>
+            <td>2007-08-22T23:17:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-4483">CVE-2007-4483</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in index.php in the WordPress Classic 1.5 theme in WordPress before 2.1.3 allows remote attackers to inject arbitrary web script or HTML via the PATH_INFO (PHP_SELF).</td>
+            <td>N/A</td>
+            <td>2007-08-22T23:17:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-4544">CVE-2007-4544</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in wp-newblog.php in WordPress multi-user (MU) 1.0 and earlier allows remote attackers to inject arbitrary web script or HTML via the weblog_id parameter (Username field).</td>
+            <td>N/A</td>
+            <td>2007-08-27T23:17:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-4893">CVE-2007-4893</a></td>
+            <td>wp-admin/admin-functions.php in Wordpress before 2.2.3 and Wordpress multi-user (MU) before 1.2.5a does not properly verify the unfiltered_html privilege, which allows remote attackers to conduct cross-site scripting (XSS) attacks via modified data to (1) post.php or (2) page.php with a no_filter field.</td>
+            <td>N/A</td>
+            <td>2007-09-14T18:17:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-4894">CVE-2007-4894</a></td>
+            <td>Multiple SQL injection vulnerabilities in Wordpress before 2.2.3 and Wordpress multi-user (MU) before 1.2.5a allow remote attackers to execute arbitrary SQL commands via the post_type parameter to the pingback.extensions.getPingbacks method in the XMLRPC interface, and other unspecified parameters related to "early database escaping" and missing validation of "query string like parameters."</td>
+            <td>N/A</td>
+            <td>2007-09-14T18:17:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-5105">CVE-2007-5105</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in wp-register.php in WordPress 2.0 and 2.0.1 allows remote attackers to inject arbitrary web script or HTML via the user_email parameter.</td>
+            <td>N/A</td>
+            <td>2007-09-26T22:17:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-5106">CVE-2007-5106</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in wp-register.php in WordPress 2.0 allows remote attackers to inject arbitrary web script or HTML via the user_login parameter.</td>
+            <td>N/A</td>
+            <td>2007-09-26T22:17:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-5161">CVE-2007-5161</a></td>
+            <td>Cross-zone scripting vulnerability in the internal browser in i-Systems Feedreader 3.10 allows remote attackers to inject arbitrary web script or HTML via an item in a feed, as demonstrated by a WordPress blog update.  NOTE: this was originally reported as XSS.</td>
+            <td>N/A</td>
+            <td>2007-10-01T05:17:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-5229">CVE-2007-5229</a></td>
+            <td>Cross-site request forgery (CSRF) vulnerability in the FeedBurner FeedSmith 2.2 plugin for WordPress allows remote attackers to change settings and hijack blog feeds via a request to wp-admin/options-general.php that submits parameter values to FeedBurner_FeedSmith_Plugin.php, as demonstrated by the (1) feedburner_url and (2) feedburner_comments_url parameters.</td>
+            <td>N/A</td>
+            <td>2007-10-05T23:17:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-5710">CVE-2007-5710</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in wp-admin/edit-post-rows.php in WordPress 2.3 allows remote attackers to inject arbitrary web script or HTML via the posts_columns array parameter.</td>
+            <td>N/A</td>
+            <td>2007-10-30T19:46:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-5800">CVE-2007-5800</a></td>
+            <td>Multiple PHP remote file inclusion vulnerabilities in the BackUpWordPress 0.4.2b and earlier plugin for WordPress allow remote attackers to execute arbitrary PHP code via a URL in the bkpwp_plugin_path parameter to (1) plugins/BackUp/Archive.php; and (2) Predicate.php, (3) Writer.php, (4) Reader.php, and other unspecified scripts under plugins/BackUp/Archive/.</td>
+            <td>N/A</td>
+            <td>2007-11-03T00:46:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-6013">CVE-2007-6013</a></td>
+            <td>Wordpress 1.5 through 2.3.1 uses cookie values based on the MD5 hash of a password MD5 hash, which allows attackers to bypass authentication by obtaining the MD5 hash from the user database, then generating the authentication cookie from that hash.</td>
+            <td>9.8</td>
+            <td>2007-11-19T21:46:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-6318">CVE-2007-6318</a></td>
+            <td>SQL injection vulnerability in wp-includes/query.php in WordPress 2.3.1 and earlier allows remote attackers to execute arbitrary SQL commands via the s parameter, when DB_CHARSET is set to (1) Big5, (2) GBK, or possibly other character set encodings that support a "\" in a multibyte character.</td>
+            <td>N/A</td>
+            <td>2007-12-12T00:46:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-6369">CVE-2007-6369</a></td>
+            <td>Multiple directory traversal vulnerabilities in resize.php in the PictPress 0.91 and earlier plugin for WordPress allow remote attackers to read arbitrary files via a .. (dot dot) in the (1) size or (2) path parameter.</td>
+            <td>N/A</td>
+            <td>2007-12-15T01:46:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2007-6677">CVE-2007-6677</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in Peter's Random Anti-Spam Image 0.2.4 and earlier plugin for WordPress allows remote attackers to inject arbitrary web script or HTML via the comment field in the comment form.</td>
+            <td>N/A</td>
+            <td>2008-01-10T00:46:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2008-0191">CVE-2008-0191</a></td>
+            <td>WordPress 2.2.x and 2.3.x allows remote attackers to obtain sensitive information via an invalid p parameter in an rss2 action to the default URI, which reveals the full path and the SQL database structure.</td>
+            <td>N/A</td>
+            <td>2008-01-10T00:46:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2008-0192">CVE-2008-0192</a></td>
+            <td>Multiple cross-site scripting (XSS) vulnerabilities in WordPress 2.0.9 and earlier allow remote attackers to inject arbitrary web script or HTML via the popuptitle parameter to (1) wp-admin/post.php or (2) wp-admin/page-new.php.</td>
+            <td>N/A</td>
+            <td>2008-01-10T00:46:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2008-0193">CVE-2008-0193</a></td>
+            <td>Cross-site scripting (XSS) vulnerability in wp-db-backup.php in WordPress 2.0.11 and earlier, and possibly 2.1.x through 2.3.x, allows remote attackers to inject arbitrary web script or HTML via the backup parameter in a wp-db-backup.php action to wp-admin/edit.php.</td>
+            <td>N/A</td>
+            <td>2008-01-10T00:46:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2008-0194">CVE-2008-0194</a></td>
+            <td>Directory traversal vulnerability in wp-db-backup.php in WordPress 2.0.3 and earlier allows remote attackers to read arbitrary files, delete arbitrary files, and cause a denial of service via a .. (dot dot) in the backup parameter in a wp-db-backup.php action to wp-admin/edit.php.  NOTE: this might be the same as CVE-2006-5705.1.</td>
+            <td>N/A</td>
+            <td>2008-01-10T00:46:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2008-0195">CVE-2008-0195</a></td>
+            <td>WordPress 2.0.11 and earlier allows remote attackers to obtain sensitive information via an empty value of the page parameter to certain PHP scripts under wp-admin/, which reveals the path in various error messages.</td>
+            <td>N/A</td>
+            <td>2008-01-10T00:46:00.000</td>
+        </tr>
+    
+        <tr>
+            <td><a href="https://nvd.nist.gov/vuln/detail/CVE-2008-0196">CVE-2008-0196</a></td>
+            <td>Multiple directory traversal vulnerabilities in WordPress 2.0.11 and earlier allow remote attackers to read arbitrary files via a .. (dot dot) in (1) the page parameter to certain PHP scripts under wp-admin/ or (2) the import parameter to wp-admin/admin.php, as demonstrated by discovering the full path via a request for the \..\..\wp-config pathname; and allow remote attackers to modify arbitrary files via a .. (dot dot) in the file parameter to wp-admin/templates.php.</td>
+            <td>N/A</td>
+            <td>2008-01-10T00:46:00.000</td>
+        </tr>
+    
+    </table>
+</body>
+</html>
